@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-15T02:18:51.504210+00:00",
-  "total": 96,
+  "last_updated": "2026-12-16T02:29:43.200856+00:00",
+  "total": 98,
   "articles": [
+    {
+      "id": "21d15f6820fb46a4a1c0241037b14eed",
+      "umc": "UMCG",
+      "title": "Onderzoeker van UMCG krijgt bijna miljoen euro voor onderzoek naar hartfalen - Drimble",
+      "summary": "Onderzoeker van UMCG krijgt bijna miljoen euro voor onderzoek naar hartfalen Drimble",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSHRGcEtUTlB1Y1BtcTRFaGlOQVU4MXREQ3R3Z0JRdnNXSkdiU2FQdzRFQWNrRVRKOVNhbmZMdUFQTDFySVllNndzYVdkUU51bHFEV3lmcWNhZDQweFRpTFFjVDNLWWFaVGJ1Tl92TnIwX1dFWVRKRlFhQnVUZExFUjBWcjlmeENVcTVhOVpTc2pta0NvRVk2bGpyc213RzNYVUZqVTVVa1o4bGJhQUpjSjdtZUJ4SUhsQ1d0cTZrWmZCWE0w?oc=5",
+      "source": "NEWS",
+      "published": "2026-12-15T09:56:40+00:00",
+      "tags": [
+        "Cardiologie"
+      ]
+    },
     {
       "id": "5ebce704398fb8b113ad4f488b4a1d7e",
       "umc": "Radboudumc",
@@ -11,6 +23,18 @@
       "source": "NEWS",
       "published": "2026-12-10T11:38:52+00:00",
       "tags": []
+    },
+    {
+      "id": "4e8d5abdabd5354912f5295df78815bf",
+      "umc": "Radboudumc",
+      "title": "Zelf een MRI-scan uitvoeren vanuit een luie stoel: Radboudumc werkt aan nieuwe techniek - RN7",
+      "summary": "Zelf een MRI-scan uitvoeren vanuit een luie stoel: Radboudumc werkt aan nieuwe techniek RN7",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWgzLXlTWjdVeU03QVpOMDAwTmpjWjhoQ2hnN29hcXY3SzhqN3NfNG43eGxzaGRwem9ZWDNVMUF3dGRCdWJlMVgzV2pXcmVNTXBsT184M2RWbmQzalBHb09ReGhZSlk0NmRyTUZHc2FJRVctdjk2d01vZFExWDRHTTY3VUVrc2lHT1A3a2FYS3NObFptNFhxRTBIaDNqbnhHSWt6YVdVYUctR00zNEdzZHBSRXpIVnF6NjZzbA?oc=5",
+      "source": "NEWS",
+      "published": "2026-11-23T08:00:00+00:00",
+      "tags": [
+        "Diagnostiek & beeldvorming"
+      ]
     },
     {
       "id": "b4f8276afc1465df3141ab8fbe2efd28",
