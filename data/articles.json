@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T13:32:43.923460+00:00",
-  "total": 98,
+  "last_updated": "2026-12-18T13:05:36.655714+00:00",
+  "total": 102,
   "articles": [
     {
       "id": "21d15f6820fb46a4a1c0241037b14eed",
@@ -25,6 +25,16 @@
       "tags": []
     },
     {
+      "id": "6edf62aa91a5eda6cf7dc27dd1f89afe",
+      "umc": "Radboudumc",
+      "title": "Radboudumc investeert in nieuwe technologie voor kinderen met een spierziekte - Radboudumc",
+      "summary": "Radboudumc investeert in nieuwe technologie voor kinderen met een spierziekte Radboudumc",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUxjY05PMTE5ejJSX1NIWk5QUFV1MmkwWUpZSERwUzZOZUxfeTJUVmV5eHF0MnFMaWpWVE9BTzE2ZTdnSFNlM0hGelN3MWR3QlJ3Q01CeVVVd1U5cE5peTF6OE56SzR6cUROZk5pbXJsQWM0dHduU0pKc2tTRDlYRmw3RFBpMkxLcnU3ZjNnTHg4ZEg0dzNaSHlsR0w2b2kyUERLUmRGVzFpb3djSS1xN25weHZKUQ?oc=5",
+      "source": "NEWS",
+      "published": "2026-12-09T08:00:00+00:00",
+      "tags": []
+    },
+    {
       "id": "4e8d5abdabd5354912f5295df78815bf",
       "umc": "Radboudumc",
       "title": "Zelf een MRI-scan uitvoeren vanuit een luie stoel: Radboudumc werkt aan nieuwe techniek - RN7",
@@ -32,6 +42,18 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWgzLXlTWjdVeU03QVpOMDAwTmpjWjhoQ2hnN29hcXY3SzhqN3NfNG43eGxzaGRwem9ZWDNVMUF3dGRCdWJlMVgzV2pXcmVNTXBsT184M2RWbmQzalBHb09ReGhZSlk0NmRyTUZHc2FJRVctdjk2d01vZFExWDRHTTY3VUVrc2lHT1A3a2FYS3NObFptNFhxRTBIaDNqbnhHSWt6YVdVYUctR00zNEdzZHBSRXpIVnF6NjZzbA?oc=5",
       "source": "NEWS",
       "published": "2026-11-23T08:00:00+00:00",
+      "tags": [
+        "Diagnostiek & beeldvorming"
+      ]
+    },
+    {
+      "id": "315e71ba390d61c599ed82c53896824a",
+      "umc": "Radboudumc",
+      "title": "Eerste MRI-scanner in de vorm van een luie stoel komt eraan - Radboudumc",
+      "summary": "Eerste MRI-scanner in de vorm van een luie stoel komt eraan Radboudumc",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT3RmNC1jQS1ZLU9iZnVVOU5WcEQ2cVpXOXNzUzFQVWh0N1FQU0xRNnBIUWRldGZhY0xqYTJRR3RHQTdZMF9ac1N0Ti0xQjF2dDZPMVdjY3VNRDNMUFJmYm8tZDZsUG4zS0dWM3pfTmNwS18tRjhHZXM2NF9Bck9KODBtQnNJT29qQnd0RTM4SldPZ0JSQjNGd3B4RlFYQQ?oc=5",
+      "source": "NEWS",
+      "published": "2026-11-23T07:34:01+00:00",
       "tags": [
         "Diagnostiek & beeldvorming"
       ]
@@ -117,6 +139,16 @@
       "tags": []
     },
     {
+      "id": "5fd74264eed79d23bbc1bc63e359f50a",
+      "umc": "Radboudumc",
+      "title": "Tien jaar TURBO: van idee naar impact voor de patiënt HealthTech Nexus verbindt zorg en technologie - Radboudumc",
+      "summary": "Tien jaar TURBO: van idee naar impact voor de patiënt HealthTech Nexus verbindt zorg en technologie Radboudumc",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGR6bWo3Ry1pTlFWMXkyOHFWb1NmaXFZVnBJckp4bGNhNEYwVFM4RlZBeUVDeGFJTXlrVGVNRlNLNUcwb1IxTTZMWGdNZ29pSk5UcjU4WkYzNDJLb0JGNEtxUVFZeEVSZjFpaUoxWV9vclZ3aDNiRjZvODk0LW9OemgxNngtaGp4bjhMb2JqY2Yxbldu?oc=5",
+      "source": "NEWS",
+      "published": "2026-10-06T21:48:47+00:00",
+      "tags": []
+    },
+    {
       "id": "055b76eafc37d81f888cb7d331348466",
       "umc": "LUMC",
       "title": "LUMC-onderzoek zet vraagtekens bij interpretatie van populaire verouderingstesten - Drimble",
@@ -175,6 +207,19 @@
       "source": "NEWS",
       "published": "2026-10-01T19:28:29+00:00",
       "tags": []
+    },
+    {
+      "id": "0c454ce35189ea4d3cad66b22e1d6135",
+      "umc": "Radboudumc",
+      "title": "Wanneer is bewegen schadelijk? Onderzoek op minihart geeft antwoorden Micro-Athlete - Radboudumc",
+      "summary": "Wanneer is bewegen schadelijk? Onderzoek op minihart geeft antwoorden Micro-Athlete Radboudumc",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTBpNmJVMjJNazFHaWZZaEhoaVdmVXQyZHAyWnQ3cW5PUG5GN1R4WVRxZXlSRy0wVmo0U0NGb0FnWXRUdWIxQmlacmlScnp4X2Jnb0hBT0l0SWN5eTc2TEF2RDd2UTBQaE0xSUFEV2dPN3U4TzR0Zll6ZDNMS3poTDM2ZlBtaWxRSUZsVmprUHNtS3dVZk9lWWxZcmV2MlM5U1N3MVlRQlRhZw?oc=5",
+      "source": "NEWS",
+      "published": "2026-09-29T15:22:12+00:00",
+      "tags": [
+        "Genomica & genetica",
+        "Cardiologie"
+      ]
     },
     {
       "id": "34fa72ffe717788fbaacb3fddf817c07",
