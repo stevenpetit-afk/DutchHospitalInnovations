@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T12:36:01.607475+00:00",
-  "total": 102,
+  "last_updated": "2026-12-20T12:41:44.245293+00:00",
+  "total": 103,
   "articles": [
     {
       "id": "21d15f6820fb46a4a1c0241037b14eed",
@@ -32,6 +32,16 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR0RteGNkai1xUWR3SnFsRlVnZG91UjN3bnV5S052S1RnZk12djJXTUpkQWZFVGgyZUxXTmNfRzlzX01KRDFrUUZBYXd6b3hpNGJMSDNVRWM3MnNIY1J5SHFxcFMxd1lvcG1vWl90WmZLWVlFanV5VEFROFJFUXFPdnBRNUtpbXNKeGlDRUNITVpaeTFWZV9MbXU5R2dWZVlVSnVSNG43cVNqSUt5WFBlOC12MGZVN3lq?oc=5",
       "source": "NEWS",
       "published": "2026-12-09T08:00:00+00:00",
+      "tags": []
+    },
+    {
+      "id": "3d043e728b1f32f26f8b3acdaacc0182",
+      "umc": "Radboudumc",
+      "title": "Wetenschap­pelijk onderzoek MIND-PD - Radboudumc",
+      "summary": "Wetenschap­pelijk onderzoek MIND-PD Radboudumc",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNFM1NTctU0x4dDlJakJUWVhUWFROc0JnNHltY25uMnh1cjQ1dXpKMXNzVlBycWdYQjJxcDI0aF84VTRzWHczdjc5UURjbTJCM1pFVGdkUWpSdndfMGFGbWZBYWhhaHQ0d0tJek9CRHRET1plakJhUHp5Z3gxTThweWtkV3lYYkRwMHY1WFNxTl8zZ09aWHRoYVRGT1pXYkM0YndyeHF3cFM0TmhyNE91YnFaNXctWFN6ZnNCNlFnRy1ZbURDZ09FZWViSEttVjNZZnVxLWJLMDdVVGM?oc=5",
+      "source": "NEWS",
+      "published": "2026-11-24T20:18:21+00:00",
       "tags": []
     },
     {
