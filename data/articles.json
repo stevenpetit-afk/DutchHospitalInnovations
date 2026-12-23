@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-22T14:25:13.909044+00:00",
-  "total": 103,
+  "last_updated": "2026-12-23T14:06:24.850482+00:00",
+  "total": 104,
   "articles": [
+    {
+      "id": "ff98f48d924112be9d448f3ab938313e",
+      "umc": "Radboudumc",
+      "title": "Hoe helpt AI de patiënt en de zorg? - Radboudumc",
+      "summary": "Hoe helpt AI de patiënt en de zorg? Radboudumc",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcVFocFF2S05rcDJZVTF1cGxIbW4zN0g2SmNvaDRXSjhXU0gtTUJuU3FqX19MNDk0LWpJTWVoXzdzUmNxQ2pPSjNRSWZsX2FTZzJ0cThnUnA3elJBdkcxZXRsNU45N3JidmtfNHAzRG9mRk1EUjdrYWZ4MndQSXlJQVpHY1VXSmtid1hrZUpWM0FLOVYxRGFlc0hzMDlsZUI3eTRnVTg1T0k5dnF4Ym83UUk5eEpDU19yejNNRWN0VlozTEgzdVAybEpHOXRJbTdZOEo3WGtiTUMxVmFqRllHUVRvd0E0aUNtVWJXSWJVbFh2a19ESFkzSXpFQlpMbU5MNHc?oc=5",
+      "source": "NEWS",
+      "published": "2026-12-15T11:58:35+00:00",
+      "tags": [
+        "AI & machine learning"
+      ]
+    },
     {
       "id": "21d15f6820fb46a4a1c0241037b14eed",
       "umc": "UMCG",
