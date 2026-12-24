@@ -1,7 +1,30 @@
 {
-  "last_updated": "2026-12-23T14:06:24.850482+00:00",
-  "total": 104,
+  "last_updated": "2026-12-24T14:09:27.312399+00:00",
+  "total": 106,
   "articles": [
+    {
+      "id": "b664a8e234e026f663e6d6c6f1b85c22",
+      "umc": "Erasmus MC",
+      "title": "Bijzondere schenking versnelt onderzoek naar ziekte van Pompe - Amazing Erasmus MC",
+      "summary": "Bijzondere schenking versnelt onderzoek naar ziekte van Pompe Amazing Erasmus MC",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWC1XYnhfWDFHMWtxRGNsQmZrcDItZ2x4emxBN25RQVZtMDBJX2FNY24zN2JzY1RYaDNSQ3ZUYndXR3JYa04xakZZZmdRU2VweERvSnlKM2t2Ny02MEtsNV9ORzZNeTJ3N05OakR1dUlBaXBwd2JrQnk5Q3k5RWpsbUpwdjdLcnFORXBXUmdWTlJrbWJ2eGh6RnBVdTRCb1JYLXRJ?oc=5",
+      "source": "NEWS",
+      "published": "2026-12-24T08:00:49+00:00",
+      "tags": []
+    },
+    {
+      "id": "05d8e5deeea210af995376a3536e7527",
+      "umc": "Maastricht UMC+",
+      "title": "Maastricht UMC+ repareert hartklep met Da Vinci 5-robot - ICT&health",
+      "summary": "Maastricht UMC+ repareert hartklep met Da Vinci 5-robot ICT&health",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQblM2QkpPbXJlSTNOZmVmd0RZU1hGRG54YXJmMkgyNkk4WkpMVW1TcVA5djhMTXpBR2J4blY4SkFvVHV3SUZsYWNGQVBXd0hxRGpndFAyU1dEd05jQXhVSWhmdWNGeG1BY3FBVUg5NVdLWko2WUY1anhxWnhnU2Q4SnJJZl9MTXRzcnBJUG5ubw?oc=5",
+      "source": "NEWS",
+      "published": "2026-12-23T11:06:18+00:00",
+      "tags": [
+        "Cardiologie",
+        "Chirurgie & robotica"
+      ]
+    },
     {
       "id": "ff98f48d924112be9d448f3ab938313e",
       "umc": "Radboudumc",
